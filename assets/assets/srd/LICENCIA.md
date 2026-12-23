@@ -21,3 +21,9 @@ entrada en la app (se guarda como copia del usuario sin tocar el original).
 Los conjuros (319, de ellos 24 trucos) se generan con `tool/importar_conjuros_srd.dart` a partir de
 https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1_ES.pdf. Cambios respecto al original:
 la escuela "Ilusionismo" aparece como "Ilusión" y las tablas se han pasado a texto.
+
+Los monstruos, los objetos y los estados se generan con `tool/importar_fichas_srd.dart` a partir del
+mismo PDF. Cambios respecto al original: la rareza "infrecuente" aparece como "Poco común" y las
+demás en masculino; si un objeto tiene varias rarezas, se guarda la primera y su descripción empieza
+con una línea "Rareza:" que las explica todas; las tablas y los recuadros se han pasado a texto; y el
+texto general sobre una criatura de los apéndices está en su descripción.
