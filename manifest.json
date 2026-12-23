@@ -1,12 +1,12 @@
 {
-    "name": "rol_tavern",
-    "short_name": "rol_tavern",
+    "name": "Rol Tavern",
+    "short_name": "Rol Tavern",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#24130A",
+    "theme_color": "#2A2622",
+    "description": "La taberna del máster: prepara y dirige partidas de rol.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
