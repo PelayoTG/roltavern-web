@@ -17,3 +17,7 @@ Contiene: monstruos (bestiario completo, criaturas varias y PNJ), conjuros, obje
 mágicos, equipo mundano (armaduras, armas, equipo de aventureros, herramientas,
 monturas y vehículos) y estados. Cualquier error de extracción puede corregirse editando la
 entrada en la app (se guarda como copia del usuario sin tocar el original).
+
+Los conjuros (319, de ellos 24 trucos) se generan con `tool/importar_conjuros_srd.dart` a partir de
+https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1_ES.pdf. Cambios respecto al original:
+la escuela "Ilusionismo" aparece como "Ilusión" y las tablas se han pasado a texto.
